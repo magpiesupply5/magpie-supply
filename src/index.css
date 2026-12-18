@@ -97,6 +97,8 @@ h1, h2, h3, p { margin: 0; }
 .hslide.miami { position: relative; min-height: 560px; background: linear-gradient(90deg, #047164 0%, #006254 42%, #005244 100%); color: #fff; }
 /* PC: 공식 배너를 화면 가운데 띠로, 우리 부스 정보는 모델 오른쪽 빈 자리에 */
 .miami-banner { position: absolute; left: 0; right: 0; top: 72px; bottom: 0; display: flex; align-items: center; }
+.miami-banner { cursor: pointer; }
+.miami-banner picture { display: contents; } /* 링크(a) 안에서도 배너 크기 그대로 */
 .miami-banner img {
   width: 100%; height: min(27vw, 78%); object-fit: cover; object-position: 100% 50%;
   -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 12%, #000 88%, transparent 100%);

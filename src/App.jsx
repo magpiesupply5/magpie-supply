@@ -21,6 +21,7 @@ const SHOW = {
   name: "Cosmoprof North America Miami",
   exhibitingAs: "Magpie Supply Korea",
   booth: "235",
+  url: "https://cosmoprofnorthamerica.com/miami/", // 배너 누르면 주최 측 공식 홈페이지 (새 창)
   until: "2027-01-29T05:00:00Z", // Jan 28 자정 (마이애미 시간)
 };
 const showActive = () => Date.now() < new Date(SHOW.until).getTime();
@@ -199,10 +200,12 @@ const MagpieSupply = () => {
 
         {slideCount > 1 && (
           <div className={"hslide miami" + (slide === 1 ? " on" : "")}>
-            <picture className="miami-banner">
-              <source media="(max-width: 860px)" srcSet="/site/cosmoprof-miami-mobile.jpg" />
-              <img src="/site/cosmoprof-miami-desktop.jpg" alt="Cosmoprof North America Miami, Miami Beach Convention Center, January 26 to 28, 2027" />
-            </picture>
+            <a className="miami-banner" href={SHOW.url} target="_blank" rel="noopener noreferrer" aria-label="Cosmoprof North America Miami official website">
+              <picture>
+                <source media="(max-width: 860px)" srcSet="/site/cosmoprof-miami-mobile.jpg" />
+                <img src="/site/cosmoprof-miami-desktop.jpg" alt="Cosmoprof North America Miami, Miami Beach Convention Center, January 26 to 28, 2027" />
+              </picture>
+            </a>
             <div className="miami-info">
               <div className="miami-text">
                 <div className="miami-eyebrow">Meet us in Miami</div>
